@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hi there, I’m Apurva Dabhade  
 
-<!--
-**ApurvaDabhade/ApurvaDabhade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Final-year B.Tech IT student @ VIIT | Passionate about **AI, Full-Stack Development, and UI/UX Design**  
+⚡ Skilled in **React.js, Python, Java, C++, MySQL, Firebase, Figma, Canva**  
+🛠️ Projects: MediConnect (AI Healthcare Platform) | Smart Krishi Advisory (Agri-Tech Platform)  
+🌱 Exploring **AI-driven web apps, cloud technologies, and user-centered design**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats  
+![Apurva's GitHub stats](https://github-readme-stats.vercel.app/api?username=ApurvaDabhade&show_icons=true&theme=radical)  
+
+### 🔗 Connect with Me  
+[LinkedIn](https://www.linkedin.com/in/apurva-dabhade-14969a295) • [LeetCode](https://leetcode.com/u/apurvadabhade_27/) • [GitHub](https://github.com/ApurvaDabhade)  
