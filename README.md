@@ -1,6 +1,6 @@
 # 👋 Hi there, I’m Apurva Dabhade  
 
-💻 Final-year B.Tech IT student @ VIIT | Passionate about **AI, Full-Stack Development, and UI/UX Design**  
+💻 Final-year B.Tech Entc student @ VIIT | Passionate about **AI, Full-Stack Development, and UI/UX Design**  
 ⚡ Skilled in **React.js, Python, Java, C++, MySQL, Firebase, Figma, Canva**  
 🛠️ Projects: MediConnect (AI Healthcare Platform) | Smart Krishi Advisory (Agri-Tech Platform)  
 🌱 Exploring **AI-driven web apps, cloud technologies, and user-centered design**  
